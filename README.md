@@ -3,7 +3,7 @@
 SkillSwap is a client-side Peer Skill Exchange & Time-Credit Platform built with plain HTML, CSS, and vanilla JavaScript (no build step, persisted in `localStorage`).
 
 ## Features
-- **Roll Number Banner**: Displays `YOUR_ROLL_NUMBER` prominently on first load across mobile and desktop.
+- **Roll Number Banner**: Displays `2601030158` prominently on first load across mobile and desktop.
 - **Pure-Function Core (`store.js`)**: All business rules (`bookSlot`, `cancelBooking`, `rateBooking`, `completeBooking`, `createOffer`) operate as pure functions on a single state object and always write to an immutable transaction ledger.
 - **Derived Wallet Balances**: Every member's balance is strictly derived as `startingCredits (10) + sum(ledger)`, with a visible reconciliation formula in the Wallet view.
 - **Skill Marketplace**: Live search by skill title or mentor name, category and level filters, sorting by credit cost or rating, slot picker modal, and "Fully Booked" / "Your Offer" guards.
